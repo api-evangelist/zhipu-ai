@@ -76,7 +76,7 @@ Everything profiled for Zhipu AI is published on APIs.io rather than in this rep
 
 - [Zhipu AI Agents API](https://apis.io/apis/zhipu-ai/zhipu-ai-agents-api/) — The Agents API from Zhipu AI — 3 operation(s) for agents.
 - [Zhipu AI Tools API](https://apis.io/apis/zhipu-ai/zhipu-ai-tools-api-api/) — The Tools API API from Zhipu AI — 1 operation(s) for tools api.
-- [Zhipu AI Paa S API](https://apis.io/apis/zhipu-ai/zhipu-ai-paa-s-api/) — The Paa S API from Zhipu AI — 10 operation(s) for paa s.
+- [Zhipu AI Paa S API](https://apis.io/apis/zhipu-ai/zhipu-ai-paa-s-api/) — The Paa S API from Zhipu AI, for paa s.
 
 ### Published properties
 
@@ -92,7 +92,34 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Zhipu Ai Agentic Access](https://apis.io/agentic-access/zhipu-ai/zhipu-ai-agentic-access/)
+- [Zhipu AI Agentic Access](https://apis.io/agentic-access/zhipu-ai/zhipu-ai-agentic-access/)
+
+#### JSON Schema (16)
+
+The data models the API reads and writes.
+
+- [AudioTranscriptionRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-audio-transcription-request/)
+- [ChatCompletionLanguageRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-chat-completion-language-request/)
+- [ChatCompletionTextRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-chat-completion-text-request/)
+- [ChatCompletionVisionRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-chat-completion-vision-request/)
+- [CogVideoX3Request](https://apis.io/schemas/zhipu-ai/zhipu-ai-cog-video-x3-request/)
+- [GlmSlideAgentConversationResponse](https://apis.io/schemas/zhipu-ai/zhipu-ai-glm-slide-agent-conversation-response/)
+- [GlmSlideAgentRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-glm-slide-agent-request/)
+- [GlmSlideAgentResponse](https://apis.io/schemas/zhipu-ai/zhipu-ai-glm-slide-agent-response/)
+- [ReaderRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-reader-request/)
+- [ReaderResponse](https://apis.io/schemas/zhipu-ai/zhipu-ai-reader-response/)
+- [SpecialEffectsVideosAgentRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-special-effects-videos-agent-request/)
+- [TokenizerRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-tokenizer-request/)
+- [TranslationAgentRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-translation-agent-request/)
+- [TranslationAgentResponse](https://apis.io/schemas/zhipu-ai/zhipu-ai-translation-agent-response/)
+- [ViduFrames2VideoRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-vidu-frames2-video-request/)
+- [ViduImage2VideoRequest](https://apis.io/schemas/zhipu-ai/zhipu-ai-vidu-image2-video-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Zhipu Ai Context](https://apis.io/jsonld/zhipu-ai/zhipu-ai-context/)
 
 #### Collections (4)
 
@@ -103,31 +130,45 @@ Postman and Open Collection request collections.
 - [Z.AI Agents Paas API](https://apis.io/collections/zhipu-ai/open-zhipu-ai-paas-api/)
 - [Z.AI Agents Tools API API](https://apis.io/collections/zhipu-ai/open-zhipu-ai-tools-api-api/)
 
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Zhipu AI Agents Api Phrasing Overlay](https://apis.io/overlays/zhipu-ai/zhipu-ai-agents-api-phrasing-overlay/)
+- [Zhipu AI Paa S Api Phrasing Overlay](https://apis.io/overlays/zhipu-ai/zhipu-ai-paa-s-api-phrasing-overlay/)
+- [Zhipu AI Tools Api Api Phrasing Overlay](https://apis.io/overlays/zhipu-ai/zhipu-ai-tools-api-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Zhipu AI API Rules](https://apis.io/rules/zhipu-ai/zhipu-ai-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Zhipu Ai Authentication](https://apis.io/security/zhipu-ai/zhipu-ai-authentication/)
-- [Zhipu Ai Domain Security](https://apis.io/security/zhipu-ai/zhipu-ai-domain-security/)
-- [Zhipu Ai Vulnerability Disclosure](https://apis.io/security/zhipu-ai/zhipu-ai-vulnerability-disclosure/)
+- [Zhipu AI Authentication](https://apis.io/security/zhipu-ai/zhipu-ai-authentication/)
+- [Zhipu AI Domain Security](https://apis.io/security/zhipu-ai/zhipu-ai-domain-security/)
+- [Zhipu AI Vulnerability Disclosure](https://apis.io/security/zhipu-ai/zhipu-ai-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Zhipu Ai Plans Pricing](https://apis.io/plans/zhipu-ai/zhipu-ai-plans-pricing/)
+- [Zhipu AI Plans Pricing](https://apis.io/plans/zhipu-ai/zhipu-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Zhipu Ai Rate Limits](https://apis.io/rate-limits/zhipu-ai/zhipu-ai-rate-limits/)
+- [Zhipu AI Rate Limits](https://apis.io/rate-limits/zhipu-ai/zhipu-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Zhipu Ai Finops](https://apis.io/finops/zhipu-ai/zhipu-ai-finops/)
+- [Zhipu AI Finops](https://apis.io/finops/zhipu-ai/zhipu-ai-finops/)
 
 ## Where to find this API
 
@@ -135,24 +176,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.zhipuai.cn/)
 - [Documentation](https://docs.z.ai)
+- [Getting started](https://docs.z.ai/guides/overview/quick-start)
 - [Pricing](https://docs.z.ai/guides/overview/pricing)
 - [Blog](https://www.zhipuai.cn/blog)
 - [GitHub](https://github.com/zai-org)
 
 ## API Evangelist rating
 
-**Kin Score 37.2** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 40.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 48.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Contract quality | 59.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 55.3 |
+| Access clarity | 51.1 |
 
-**Agent readiness 33.0** — agent-ready
+**Agent readiness 35.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -177,6 +219,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.4** — AI & Biometrics
 
