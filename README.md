@@ -72,10 +72,44 @@ Zhipu AI (Z.ai / BigModel) is a Chinese AI research lab and the developer of the
 
 Everything profiled for Zhipu AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zhipu-ai/](https://apis.io/providers/zhipu-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (37)
 
 - [Zhipu AI Agents API](https://apis.io/apis/zhipu-ai/zhipu-ai-agents-api/) — The Agents API from Zhipu AI — 3 operation(s) for agents.
 - [Zhipu AI Tools API](https://apis.io/apis/zhipu-ai/zhipu-ai-tools-api-api/) — The Tools API API from Zhipu AI — 1 operation(s) for tools api.
+- [Z.AI](https://apis.io/apis/zhipu-ai/zai/)
+- [Animation](https://apis.io/apis/zhipu-ai/animation/)
+- [Send](https://apis.io/apis/zhipu-ai/send/)
+- [AI Slides](https://apis.io/apis/zhipu-ai/ai-slides/)
+- [Full Stack](https://apis.io/apis/zhipu-ai/full-stack/)
+- [Magic Design](https://apis.io/apis/zhipu-ai/magic-design/)
+- [Help Me Write](https://apis.io/apis/zhipu-ai/help-me-write/)
+- [ad](https://apis.io/apis/zhipu-ai/ad/)
+- [GLM-5-Turbo](https://apis.io/apis/zhipu-ai/glm-5-turbo/)
+- [GLM-5](https://apis.io/apis/zhipu-ai/glm-5/)
+- [GLM-4.6V](https://apis.io/apis/zhipu-ai/glm-46v/)
+- [AutoGLM](https://apis.io/apis/zhipu-ai/autoglm/)
+- [GLM-4.5V](https://apis.io/apis/zhipu-ai/glm-45v/)
+- [translate](https://apis.io/apis/zhipu-ai/translate/)
+- [海报](https://apis.io/apis/zhipu-ai/api/)
+- [模型微调](https://apis.io/apis/zhipu-ai/api-2/)
+- [AI 搜索工具](https://apis.io/apis/zhipu-ai/ai/)
+- [AutoClaw](https://apis.io/apis/zhipu-ai/autoclaw/)
+- [智谱清言](https://apis.io/apis/zhipu-ai/api-3/)
+- [智谱学习中心](https://apis.io/apis/zhipu-ai/api-4/)
+- [Zread.ai](https://apis.io/apis/zhipu-ai/zreadai/)
+- [AMiner](https://apis.io/apis/zhipu-ai/aminer/)
+- [智谱AI输入法](https://apis.io/apis/zhipu-ai/ai-2/)
+- [business](https://apis.io/apis/zhipu-ai/business/)
+- [智谱首份业绩报告发布，探索AGI智能上界](https://apis.io/apis/zhipu-ai/agi/)
+- [智谱（02513.HK）公布2025年度业绩发布会安排](https://apis.io/apis/zhipu-ai/02513-hk-2025/)
+- [中关村自主大模型产业联盟第一次会员大会 结果公示](https://apis.io/apis/zhipu-ai/api-5/)
+- [GLM-PC 基座模型，CogAgent-9B 开源](https://apis.io/apis/zhipu-ai/glm-pc-cogagent-9b/)
+- [Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay](https://apis.io/apis/zhipu-ai/agent-app-agent-openday/)
+- [智谱与英特尔深化智能生态合作，落地端侧智谱清言和CodeGeeX智能编程助手](https://apis.io/apis/zhipu-ai/codegeex/)
+- [wechat](https://apis.io/apis/zhipu-ai/wechat/)
+- [WeChat QR Code](https://apis.io/apis/zhipu-ai/wechat-qr-code/)
+- [github](https://apis.io/apis/zhipu-ai/github/)
+- [huggingface](https://apis.io/apis/zhipu-ai/huggingface/)
 - [Zhipu AI Paa S API](https://apis.io/apis/zhipu-ai/zhipu-ai-paa-s-api/) — The Paa S API from Zhipu AI, for paa s.
 
 ### Published properties
